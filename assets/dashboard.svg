@@ -276,7 +276,7 @@
   font-size="17"
   letter-spacing="1.1"
   fill="#90909000"
->LAST SYNC :: 2026-12-10 18:13 UTC</text>
+>LAST SYNC :: 2026-12-11 19:35 UTC</text>
 
 
 <rect
@@ -296,7 +296,7 @@
   font-weight="800"
   fill="#F2F2F2"
   filter="url(#glow)"
->5.564</text>
+>4.503</text>
 
 
 <text
@@ -353,7 +353,7 @@
   font-size="42"
   font-weight="700"
   fill="#F2F2F2"
->199</text>
+>171</text>
 
 <line
   x1="894"
@@ -426,7 +426,7 @@
   font-size="42"
   font-weight="700"
   fill="#C1123F"
->7 DAYS</text>
+>8 DAYS</text>
 
 <line
   x1="894"
@@ -485,7 +485,7 @@
   font-size="17"
   letter-spacing="1.1"
   fill="#909090"
->2025-12-07 → 2026-12-10</text>
+>2025-12-07 → 2026-12-11</text>
 
 
 <rect
@@ -1637,21 +1637,12 @@
   width="15"
   height="15"
   rx="2"
-  fill="#650D22"
-/>
-
-<rect
-  x="454"
-  y="670"
-  width="15"
-  height="15"
-  rx="2"
   fill="#310A14"
 />
 
 <rect
   x="454"
-  y="689"
+  y="670"
   width="15"
   height="15"
   rx="2"
@@ -1660,6 +1651,15 @@
 
 <rect
   x="454"
+  y="689"
+  width="15"
+  height="15"
+  rx="2"
+  fill="#310A14"
+/>
+
+<rect
+  x="454"
   y="708"
   width="15"
   height="15"
@@ -3032,7 +3032,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3050,7 +3050,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3059,25 +3059,25 @@
   width="15"
   height="15"
   rx="2"
-  fill="#650D22"
-/>
-
-<rect
-  x="872"
-  y="746"
-  width="15"
-  height="15"
-  rx="2"
   fill="#310A14"
 />
 
 <rect
   x="872"
+  y="746"
+  width="15"
+  height="15"
+  rx="2"
+  fill="#120609"
+/>
+
+<rect
+  x="872"
   y="765"
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3086,7 +3086,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3095,7 +3095,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3122,7 +3122,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3131,7 +3131,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3140,7 +3140,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3149,7 +3149,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#650D22"
+  fill="#120609"
 />
 
 <rect
@@ -3158,7 +3158,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#650D22"
+  fill="#310A14"
 />
 
 <rect
@@ -3167,7 +3167,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3176,7 +3176,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3194,7 +3194,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3203,7 +3203,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3212,7 +3212,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#650D22"
+  fill="#120609"
 />
 
 <rect
@@ -3221,7 +3221,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#650D22"
+  fill="#120609"
 />
 
 <rect
@@ -3230,7 +3230,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3266,7 +3266,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3275,7 +3275,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3284,7 +3284,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3293,7 +3293,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3302,7 +3302,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3311,7 +3311,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3320,7 +3320,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3383,7 +3383,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#650D22"
+  fill="#120609"
 />
 
 <rect
@@ -3392,7 +3392,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3482,7 +3482,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3716,7 +3716,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3725,7 +3725,7 @@
   width="15"
   height="15"
   rx="2"
-  fill="#310A14"
+  fill="#120609"
 />
 
 <rect
@@ -3812,6 +3812,15 @@
 <rect
   x="1100"
   y="727"
+  width="15"
+  height="15"
+  rx="2"
+  fill="#310A14"
+/>
+
+<rect
+  x="1100"
+  y="746"
   width="15"
   height="15"
   rx="2"
