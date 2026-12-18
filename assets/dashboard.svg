@@ -276,7 +276,7 @@
   font-size="17"
   letter-spacing="1.1"
   fill="#90909000"
->LAST SYNC :: 2026-12-17 09:51 UTC</text>
+>LAST SYNC :: 2026-12-18 09:37 UTC</text>
 
 
 <rect
@@ -296,7 +296,7 @@
   font-weight="800"
   fill="#F2F2F2"
   filter="url(#glow)"
->4.585</text>
+>4.623</text>
 
 
 <text
@@ -353,7 +353,7 @@
   font-size="42"
   font-weight="700"
   fill="#F2F2F2"
->174</text>
+>175</text>
 
 <line
   x1="894"
@@ -426,7 +426,7 @@
   font-size="42"
   font-weight="700"
   fill="#C1123F"
->14 DAYS</text>
+>15 DAYS</text>
 
 <line
   x1="894"
@@ -485,7 +485,7 @@
   font-size="17"
   letter-spacing="1.1"
   fill="#909090"
->2025-12-14 → 2026-12-17</text>
+>2025-12-14 → 2026-12-18</text>
 
 
 <rect
@@ -3812,6 +3812,15 @@
 <rect
   x="1100"
   y="727"
+  width="15"
+  height="15"
+  rx="2"
+  fill="#310A14"
+/>
+
+<rect
+  x="1100"
+  y="746"
   width="15"
   height="15"
   rx="2"
